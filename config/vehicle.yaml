@@ -1,0 +1,5 @@
+wheelbase_m: 3.0
+track_width_m: 2.0
+max_steer_deg: 35.0
+max_speed_ms: 0.5
+max_reverse_speed_ms: 0.5
